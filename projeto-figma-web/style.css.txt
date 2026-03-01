@@ -1,0 +1,43 @@
+body{
+background-color:#f5f5f5;
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+}
+
+.container{
+text-align:center;
+margin-top:50px;
+}
+
+.imagem{
+width:300px;
+margin-bottom:20px;
+}
+
+h1{
+font-size:40px;
+color:#000;
+}
+
+.azul{
+color:#007BFF;
+font-weight:bold;
+}
+
+.texto1{
+width:600px;
+margin:20px auto;
+color:#555;
+}
+
+.texto2{
+width:600px;
+margin:20px auto;
+color:#777;
+}
+
+footer{
+margin-top:40px;
+color:#007BFF;
+font-weight:bold;
+}
